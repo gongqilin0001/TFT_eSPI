@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "version": "1.0.0",
+  "url": "https://v4.gh-proxy.org/https://github.com/yujian0815/fnmedia-ext/releases/download/guard-engine-v1/guard-engine.zip",
+  "size": 46317388,
+  "sha256": "f7d4d0a5f33069cd09cf11079a78802ceea65435bf46567174fcb6ff936f9a11",
+  "archive": "guard-engine.zip",
+  "platforms": [
+    "linux-x86_64",
+    "linux-aarch64"
+  ]
+}
